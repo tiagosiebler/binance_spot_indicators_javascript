@@ -104,12 +104,12 @@ The test suite covers:
 
 ## Project Layout
 
-- [src/index.js](/Volumes/Repositories/Private/Trading/tradertest/src/index.js): app entrypoint and shutdown wiring
-- [src/pipeline/binanceSpotCandlePipeline.js](/Volumes/Repositories/Private/Trading/tradertest/src/pipeline/binanceSpotCandlePipeline.js): REST/websocket orchestration, buffering, reconnect resync, stale-stream logging
-- [src/store/inMemoryCandleStore.js](/Volumes/Repositories/Private/Trading/tradertest/src/store/inMemoryCandleStore.js): swappable in-memory candle store
-- [src/strategy/candleCloseWorkflow.js](/Volumes/Repositories/Private/Trading/tradertest/src/strategy/candleCloseWorkflow.js): indicator + strategy loop on candle close
-- [src/orders/orderExecutionGuard.js](/Volumes/Repositories/Private/Trading/tradertest/src/orders/orderExecutionGuard.js): explicit live-order blocking boundary
-- [src/persistence/noopSnapshotPersistence.js](/Volumes/Repositories/Private/Trading/tradertest/src/persistence/noopSnapshotPersistence.js): persistence seam placeholder
+- [src/index.js](src/index.js): app entrypoint and shutdown wiring
+- [src/pipeline/binanceSpotCandlePipeline.js](src/pipeline/binanceSpotCandlePipeline.js): REST/websocket orchestration, buffering, reconnect resync, stale-stream logging
+- [src/store/inMemoryCandleStore.js](src/store/inMemoryCandleStore.js): swappable in-memory candle store
+- [src/strategy/candleCloseWorkflow.js](src/strategy/candleCloseWorkflow.js): indicator + strategy loop on candle close
+- [src/orders/orderExecutionGuard.js](src/orders/orderExecutionGuard.js): explicit live-order blocking boundary
+- [src/persistence/noopSnapshotPersistence.js](src/persistence/noopSnapshotPersistence.js): persistence seam placeholder
 
 ## Persistence Boundary
 
